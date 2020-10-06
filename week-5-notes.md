@@ -1,1 +1,1 @@
-During this week I created a git repo and uploaded some files to it for CSI-230
+During this week I created a git repo and uploaded some files to it for CSI-230 such as [[hello.sh]]
